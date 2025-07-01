@@ -32,7 +32,7 @@ Press `h` for help, generate random simulations with `R` (shift+r), and experime
 
 <br>
 
-## Rule Formats
+### Rule Formats
 
 trmt supports multiple rule notation systems:
 
